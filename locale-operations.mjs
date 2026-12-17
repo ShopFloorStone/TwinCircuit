@@ -1,5 +1,16 @@
 /** System copy only. Business identifiers, device evidence and user content stay unchanged. */
 export default {
+  "检测轮次 {round} · 件号 {unit} · 规格 v{version}": "Run {round} · Unit {unit} · Specification v{version}",
+  "重新采集一轮": "Collect a new set",
+  "检测轮次已更换，请刷新后核对。": "The measurement run changed. Refresh and check the run.",
+  "新轮次将保留旧记录，仅新采集的 8 组数据可提交。此步骤不会向设备发送任务。": "Previous records remain available. Only eight fresh readings from this run can be submitted. Starting a run sends no device commands.",
+  "开始新轮次": "Start a new run",
+  "已创建检测轮次，等待派测。": "Run created. Ready for measurement requests.",
+  "请先确认外部数字检测预约，以操作员或所有者身份开始检测。": "Confirm an external digital test reservation. An operator or owner can start the run.",
+  "此处仅供调试。需要验收时，请使用测试工作单或八向量证据工坊。": "Diagnostics only. Use the test work order or the eight-vector evidence workshop for reviewable results.",
+  "轮次 {round}": "Run {round}",
+  "历史记录": "Past record",
+  "调试或旧版记录": "Diagnostic or legacy record",
   "运行向量需要操作员或工作区所有者权限。": "An operator or workspace owner can run these vectors.",
   "8 组读回已齐全，可以提交验收。": "All 8 readbacks are ready to submit for review.",
   "设备凭据已撤销，请先核对工作台登记。": "The device credential was revoked. Check the workcell registration.",

@@ -2,6 +2,9 @@
 import industrial from './locale-industrial.mjs';
 export default {
   ...industrial,
+  "客户版 JSON": "Customer JSON",
+  "工作台": "Overview",
+  "TwinCircuit 1.5 · 自托管版": "TwinCircuit 1.5 · Self-hosted",
   "研究白皮书": "Research whitepaper",
   "阅读白皮书": "Read Whitepaper",
   "演示访客": "Demo Guest",
